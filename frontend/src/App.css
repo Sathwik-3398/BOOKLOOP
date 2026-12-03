@@ -1,0 +1,266 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+}
+
+/* Navbar */
+.navbar {
+  background: #285943;
+  color: white;
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  color: white;
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Hero */
+.hero {
+  background: #f3f0e5;
+  padding: 100px 40px;
+  text-align: center;
+}
+
+.hero h1 {
+  color: #285943;
+  font-size: 48px;
+}
+
+.hero p {
+  color: #555;
+  font-size: 18px;
+  margin-bottom: 35px;
+}
+
+.primary-button,
+.secondary-button {
+  display: inline-block;
+  padding: 14px 25px;
+  margin: 8px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.primary-button {
+  background: #285943;
+  color: white;
+}
+
+.secondary-button {
+  border: 1px solid #285943;
+  color: #285943;
+}
+
+/* Books */
+.books-section {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.books-section h2 {
+  color: #285943;
+  font-size: 32px;
+}
+
+.section-description {
+  color: #777;
+}
+
+.search-input {
+  width: 60%;
+  max-width: 500px;
+  padding: 15px;
+  margin: 25px 0 35px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.books-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.book-card {
+  width: 250px;
+  padding: 20px;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.book-image {
+  height: 160px;
+  background: #f3f0e5;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 65px;
+}
+
+.book-card h3,
+.book-card h4 {
+  color: #285943;
+}
+
+.book-card span {
+  background: #e4f0e7;
+  color: #285943;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.card-button {
+  display: block;
+  background: #285943;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  padding: 12px;
+  margin-top: 18px;
+  border-radius: 6px;
+}
+
+/* Authentication */
+.auth-section {
+  background: #f3f0e5;
+  min-height: 75vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.auth-card {
+  background: white;
+  width: 100%;
+  max-width: 430px;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.auth-card h2 {
+  color: #285943;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.auth-card > p {
+  color: #777;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.auth-card label {
+  display: block;
+  margin: 15px 0 7px;
+  font-weight: bold;
+  color: #333;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.auth-card button {
+  width: 100%;
+  padding: 14px;
+  background: #285943;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  margin-top: 22px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.auth-card button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.auth-switch a {
+  color: #285943;
+  font-weight: bold;
+}
+
+.error-message {
+  color: #c0392b !important;
+  text-align: left !important;
+  margin: 15px 0 !important;
+}
+
+/* Footer */
+.footer {
+  background: #285943;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+.footer p {
+  color: #e0e8e1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero {
+    padding: 65px 20px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+}
